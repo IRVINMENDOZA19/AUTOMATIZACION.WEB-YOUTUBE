@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CsvFileAttributes">
+    <option name="attributeMap">
+      <map>
+        <entry key="\target\01f0a6a9100502f60b201709b1c4e248_indows_duration_under_1_second.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\02ff5f884370ea9973723af6a249ce9f_context_windows_result_success.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\1353527b97389523669f4e904f0409e8_second_duration_under_1_second.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\424b4d82c25ab77f4af3a3bfc0b097c1_indows_duration_2_to_5_minutes.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\43c35e707ab9e953a7064fbb38fefcc1__2_to_5_minutes_result_success.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\5ff86d3fc00c8b4d8df269f1f5a1f85e_rome_c__windows_result_success.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\6c6d36f9e30c32de7c9611b62188ff75__under_1_second_result_pending.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\6e616c686fa7aa3cbbd24b1fe2d2560d_dows_duration_10_to_30_seconds.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\7b08cfe59a66a7acaf69e442843c1024_onds_duration_10_to_30_seconds.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\8870e6f1634e1297992f05f702b45abf_indows_duration_2_to_5_minutes.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\8a8f1362b9e050988cfc3842d629d481_rome_duration_10_to_30_seconds.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\953d4a01a6f5306df6756be93bbc9deb_duration_under_1_second.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\a396efb27cdfe5a722be3d67da3e0319_context_windows.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\abf189e861e92419a5f7ef4628ee0741_inutes_duration_2_to_5_minutes.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\b586a8bc41cc7cf1c7119ce7216f8492_chrome_duration_2_to_5_minutes.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\b587a0a9274f8b6e3d8e0bb0ae8cb9bf_context_chrome.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\bbd4b145bf64ca057c78fc3f95377a79_0_to_30_seconds_result_success.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\bce350e083ff9d04f665f886d29f1448_dows_duration_10_to_30_seconds.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\ce81faa7993810e83b16bc3457e28b78_result_success.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\d6208b144f19fcc661e0aa5bca84b239_context_chrome_result_success.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\d93f47896dc9d32e060ae3527b97983a_context_windows_result_pending.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\e3c988cc8691861b10cff74fe45e5e2c_result_pending.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\e54337ba32bd5d52b2c4a3afe4819b97_context_chrome_c__windows.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\f4bfe10ad76acaea03f39cc8abe136d8_duration_10_to_30_seconds.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\fe341b41ba7ecbad5098ebb4a4dd751b_duration_2_to_5_minutes.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+        <entry key="\target\results.csv">
+          <value>
+            <Attribute>
+              <option name="separator" value="," />
+            </Attribute>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
